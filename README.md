@@ -39,7 +39,7 @@ main.exe
 0.85 0.95 0.15 0.33
 ```
 
-## Execution Time and Performance Analysis\
+## Execution Time and Performance Analysis
 Each image size was initialized with random 8-bit pixel values and was timed across 30 runs using C's `clock()` function.
 
 | Image Size | x86-64 ASM Average Time | C Average Time | Output |
