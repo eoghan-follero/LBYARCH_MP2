@@ -1,6 +1,6 @@
 # LBYARCH S30B x86-to-C Interface Programming Project
 
-## Project Members:
+## Project Members
 * Eoghan Allen V. Follero
 
 ## Project files
@@ -43,7 +43,7 @@ main.exe
 Each image size was initialized with random 8-bit pixel values and was timed across 30 runs using C's `clock()` function.
 
 | Image Size | x86-64 ASM Average Time | C Average Time | Output |
-| :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 | 10 × 10 | 0.000477 ms | 0.000367 ms | Pass |
 | 100 × 100 | 0.045960 ms | 0.035833 ms | Pass |
 | 1000 × 1000 | 4.547230 ms | 4.821503 ms | Pass |
