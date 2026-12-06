@@ -40,7 +40,7 @@ main.exe
 ```
 
 ## Execution Time and Performance Analysis
-Each image size was initialized with random 8-bit pixel values and was timed across 30 runs using C's `clock()` function.
+Each image size was initialized with random 8-bit pixel values and was timed across 30 runs using Window's `QueryPerformanceCounter()` function.
 
 | Image Size | x86-64 ASM Average Time | C Average Time | Output |
 | :---: | :---: | :---: | :---: |
@@ -59,4 +59,4 @@ The output is verified by the function `verifyOutput()`, which compares every pi
 ![Program Output and Correctness Check](Output.png)
 
 ## Demo Video
-* **Video Link:** 
+* [Video Link]
